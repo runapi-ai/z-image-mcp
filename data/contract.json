@@ -33,9 +33,6 @@
             ],
             "required": true
           },
-          "enable_safety_checker": {
-            "type": "boolean"
-          },
           "callback_url": {
             "type": "string"
           }
